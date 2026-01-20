@@ -19,7 +19,7 @@ De meeste audits zijn goed, maar er zijn een paar verbeterpunten die de toeganke
 - Dit kan leiden tot verwarring of verkeerde keuzes bij formulieren.  
 
 **Oplossing in code:**  
-html
+``html
 <label for="size">Kies maat:</label>
 <select id="size" name="size">
   <option>S</option>
@@ -27,18 +27,18 @@ html
   <option>L</option>
   <option>XL</option>
   <option>2XL</option>
-</select>
+</select>``
 
 
 Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
 
-<select aria-label="Kies maat">
+``<select aria-label="Kies maat">
   <option>S</option>
   <option>M</option>
   <option>L</option>
   <option>XL</option>
   <option>2XL</option>
-</select>
+</select>``
 
 2 Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
 
@@ -50,14 +50,14 @@ Slechtziende gebruikers of mensen met kleurenblindheid kunnen de tekst op de kno
 
 Oplossing in code:
 
-a.round-black-btn {
+``a.round-black-btn {
     background-color: #000; /* zwart */
     color: #fff; /* wit, voldoende contrast */
     padding: 10px 20px;
     border-radius: 4px;
     text-decoration: none;
     display: inline-block;
-}
+}``
 
 Goede uitkomsten
 - Headings are structured properly: De koppen (h1, h2, etc.) zijn correct en logisch gebruikt.
