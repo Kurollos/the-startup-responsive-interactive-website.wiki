@@ -40,14 +40,15 @@ Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
   <option>2XL</option>
 </select>
 
-
-Tweede Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
+---
+## Tweede Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
 
 Beschrijving:
 De tekstkleur van de knop heeft onvoldoende contrast met de achtergrondkleur.
 
 Gevolg voor gebruikers:
 Slechtziende gebruikers of mensen met kleurenblindheid kunnen de tekst op de knop moeilijk of helemaal niet lezen.
+
 
 Oplossing in code:
 
@@ -62,7 +63,9 @@ a.round-black-btn {
     display: inline-block;
 }
 
+
 **Goede uitkomsten**
+
 Headings are structured properly: De koppen (h1, h2, etc.) zijn correct en logisch gebruikt.
 Image elements have alt attributes: Alle afbeeldingen hebben een alternatieve tekst.
 Buttons have discernible text: Knoppen bevatten duidelijke tekst of labels voor screenreader-gebruikers.
