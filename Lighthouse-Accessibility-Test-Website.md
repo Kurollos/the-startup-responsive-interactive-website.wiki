@@ -19,6 +19,7 @@ Beschrijving:
 
 **Oplossing in code:**  
 html
+``
 <label for="size">Kies maat:</label>
 <select id="size" name="size">
   <option>S</option>
@@ -27,9 +28,10 @@ html
   <option>XL</option>
   <option>2XL</option>
 </select>
-
+``
 
 **Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:**
+``
 <select aria-label="Kies maat">
   <option>S</option>
   <option>M</option>
@@ -37,6 +39,7 @@ html
   <option>XL</option>
   <option>2XL</option>
 </select>
+``
 
 **2 Probleem: Contrastproblemen bij knoppen (a.round-black-btn)**
 Beschrijving:
@@ -45,7 +48,7 @@ De tekstkleur van de knop heeft onvoldoende contrast met de achtergrondkleur.
 **Gevolg voor gebruikers:**
 Slechtziende gebruikers of mensen met kleurenblindheid kunnen de tekst op de knop moeilijk of helemaal niet lezen.
 
-
+``
 **Oplossing in code:**
 a.round-black-btn {
     background-color: #000; /* zwart */
@@ -55,7 +58,7 @@ a.round-black-btn {
     text-decoration: none;
     display: inline-block;
 }
-
+``
 
 **Goede uitkomsten**
 - Headings are structured properly: De koppen (h1, h2, etc.) zijn correct en logisch gebruikt.
