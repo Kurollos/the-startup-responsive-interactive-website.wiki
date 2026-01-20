@@ -33,9 +33,9 @@ Voeg een <label> toe met een for dat verwijst naar het id van het select-element
 </select>```
 
 
-Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
+```Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
 
-```<select aria-label="Kies maat">
+<select aria-label="Kies maat">
   <option>S</option>
   <option>M</option>
   <option>L</option>
@@ -55,7 +55,7 @@ Dit verlaagt de algemene gebruiksvriendelijkheid van de website.
 
 Oplossing in code:
 Pas de CSS aan zodat de knop voldoende contrast heeft (minimaal 4.5:1 voor normale tekst):
-
+```
 a.round-black-btn {
     background-color: #000; /* zwart */
     color: #fff; /* wit, voldoende contrast */
@@ -64,7 +64,7 @@ a.round-black-btn {
     text-decoration: none;
     display: inline-block;
 }
-
+```
 Passed Audits / Goede uitkomsten
 
 Headings are structured properly: De koppen (h1, h2, etc.) zijn correct en logisch gebruikt.
