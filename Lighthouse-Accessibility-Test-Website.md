@@ -6,10 +6,7 @@
 Ik heb een Lighthouse test gedaan voor accessibility en hierbij mijn bevindingen:
 
 **Score:** 91%
-
 De meeste audits zijn goed, maar er zijn een paar verbeterpunten die de toegankelijkheid van de website kunnen verhogen. Hieronder staat een overzicht van de problemen en de goede uitkomsten.
-
----
 
 ## 1 Probleem: Select-elementen hebben geen label
 
@@ -42,7 +39,7 @@ Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
   <option>2XL</option>
 </select>
 
-2️⃣ Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
+2 Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
 
 Beschrijving:
 De tekstkleur van de knop heeft onvoldoende contrast met de achtergrondkleur.
