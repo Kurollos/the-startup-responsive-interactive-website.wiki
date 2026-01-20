@@ -10,7 +10,7 @@ De meeste audits zijn goed, maar er zijn een paar verbeterpunten die de toeganke
 
 ---
 
-## 1️⃣ Probleem: Select-elementen hebben geen label
+## eerste Probleem: Select-elementen hebben geen label
 
 **Beschrijving:**  
 - De `<select>`-dropdowns in het productformulier hebben geen gekoppeld `<label>`.  
@@ -30,10 +30,8 @@ De meeste audits zijn goed, maar er zijn een paar verbeterpunten die de toeganke
   <option>XL</option>
   <option>2XL</option>
 </select>
-Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
 
-html
-Copy code
+Alternatief: Gebruik aria-label als je geen zichtbaar label wilt: 
 <select aria-label="Kies maat">
   <option>S</option>
   <option>M</option>
@@ -41,13 +39,14 @@ Copy code
   <option>XL</option>
   <option>2XL</option>
 </select>
-2️⃣ Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
-Beschrijving:
 
+
+Tweede Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
+
+Beschrijving:
 De tekstkleur van de knop heeft onvoldoende contrast met de achtergrondkleur.
 
 Gevolg voor gebruikers:
-
 Slechtziende gebruikers of mensen met kleurenblindheid kunnen de tekst op de knop moeilijk of helemaal niet lezen.
 
 Oplossing in code:
