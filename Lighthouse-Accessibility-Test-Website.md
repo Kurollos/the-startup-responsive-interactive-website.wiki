@@ -1,15 +1,18 @@
 <img width="959" height="443" alt="Image" src="https://github.com/user-attachments/assets/bdc078c0-d27b-43ab-8dd4-d73244fd1682" />
 <img width="958" height="191" alt="Image" src="https://github.com/user-attachments/assets/ad51788a-5831-4253-89f5-7cbef91a5e75" />
 
+# Lighthouse Accessibility Test – Resultaten
 
-**Lighthouse Accessibility Test – Resultaten**
 Ik heb een Lighthouse test gedaan voor accessibility en hierbij mijn bevindingen:
 
-**Score:** 91%
+**Score:** 91%  
 De meeste audits zijn goed, maar er zijn een paar verbeterpunten die de toegankelijkheid van de website kunnen verhogen. Hieronder staat een overzicht van de problemen en de goede uitkomsten.
 
-**1 Probleem: Select-elementen hebben geen label**
-Beschrijving: 
+---
+
+## 1️⃣ Probleem: Select-elementen hebben geen label
+
+**Beschrijving:**  
 - De `<select>`-dropdowns in het productformulier hebben geen gekoppeld `<label>`.  
 - Screenreaders hebben labels nodig om uit te leggen wat elke dropdown doet.  
 
@@ -17,9 +20,8 @@ Beschrijving:
 - Mensen die een screenreader gebruiken, begrijpen niet wat ze moeten kiezen.  
 - Dit kan leiden tot verwarring of verkeerde keuzes bij formulieren.  
 
-**Oplossing in code:**  
-html
-``
+**Oplossing in code:**
+```html
 <label for="size">Kies maat:</label>
 <select id="size" name="size">
   <option>S</option>
@@ -28,10 +30,10 @@ html
   <option>XL</option>
   <option>2XL</option>
 </select>
-``
+Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
 
-**Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:**
-``
+html
+Copy code
 <select aria-label="Kies maat">
   <option>S</option>
   <option>M</option>
@@ -39,17 +41,19 @@ html
   <option>XL</option>
   <option>2XL</option>
 </select>
-``
-
-**2 Probleem: Contrastproblemen bij knoppen (a.round-black-btn)**
+2️⃣ Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
 Beschrijving:
+
 De tekstkleur van de knop heeft onvoldoende contrast met de achtergrondkleur.
 
-**Gevolg voor gebruikers:**
+Gevolg voor gebruikers:
+
 Slechtziende gebruikers of mensen met kleurenblindheid kunnen de tekst op de knop moeilijk of helemaal niet lezen.
 
-``
-**Oplossing in code:**
+Oplossing in code:
+
+css
+Copy code
 a.round-black-btn {
     background-color: #000; /* zwart */
     color: #fff; /* wit, voldoende contrast */
@@ -58,11 +62,9 @@ a.round-black-btn {
     text-decoration: none;
     display: inline-block;
 }
-``
 
 **Goede uitkomsten**
-- Headings are structured properly: De koppen (h1, h2, etc.) zijn correct en logisch gebruikt.
-- Image elements have alt attributes: Alle afbeeldingen hebben een alternatieve tekst.
-- Buttons have discernible text: Knoppen bevatten duidelijke tekst of labels voor screenreader-gebruikers.
-- Links have discernible text: Alle links hebben tekst die duidelijk maakt waar ze naartoe leiden.
-
+Headings are structured properly: De koppen (h1, h2, etc.) zijn correct en logisch gebruikt.
+Image elements have alt attributes: Alle afbeeldingen hebben een alternatieve tekst.
+Buttons have discernible text: Knoppen bevatten duidelijke tekst of labels voor screenreader-gebruikers.
+Links have discernible text: Alle links hebben tekst die duidelijk maakt waar ze naartoe leiden.
