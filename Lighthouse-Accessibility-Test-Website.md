@@ -29,7 +29,7 @@ De meeste audits zijn goed, maar er zijn een paar verbeterpunten die de toeganke
   <option>L</option>
   <option>XL</option>
   <option>2XL</option>
-</select>
+</select>```
 
 Alternatief: Gebruik aria-label als je geen zichtbaar label wilt: 
 <select aria-label="Kies maat">
