@@ -1,8 +1,6 @@
 <img width="959" height="443" alt="Image" src="https://github.com/user-attachments/assets/bdc078c0-d27b-43ab-8dd4-d73244fd1682" />
 
 <img width="958" height="191" alt="Image" src="https://github.com/user-attachments/assets/ad51788a-5831-4253-89f5-7cbef91a5e75" />
-Lighthouse Accessibility Audit – Resultaten
-
 Lighthouse Accessibility Test – Resultaten
 
 Ik heb een Lighthouse test gedaan voor accessibility en hierbij mijn bevindingen:
@@ -25,25 +23,25 @@ Dit kan leiden tot verwarring of verkeerde keuzes bij formulieren.
 Oplossing in code:
 Voeg een <label> toe met een for dat verwijst naar het id van het select-element:
 
-<label for="size">Kies maat:</label>
+```<label for="size">Kies maat:</label>
 <select id="size" name="size">
   <option>S</option>
   <option>M</option>
   <option>L</option>
   <option>XL</option>
   <option>2XL</option>
-</select>
+</select>```
 
 
 Alternatief: Gebruik aria-label als je geen zichtbaar label wilt:
 
-<select aria-label="Kies maat">
+```<select aria-label="Kies maat">
   <option>S</option>
   <option>M</option>
   <option>L</option>
   <option>XL</option>
   <option>2XL</option>
-</select>
+</select>```
 
 2️⃣ Probleem: Contrastproblemen bij knoppen (a.round-black-btn)
 
